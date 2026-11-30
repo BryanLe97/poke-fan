@@ -78,7 +78,7 @@ export function GroupPicker({ pokemonName }: { pokemonName: string }) {
       </button>
 
       {open && (
-        <div className="absolute right-0 z-10 mt-2 w-56 rounded-xl border border-slate-200 bg-white p-2 shadow-lg dark:border-slate-700 dark:bg-slate-800">
+        <div className="absolute right-0 z-20 mt-2 w-56 rounded-xl border border-slate-200 bg-white p-2 shadow-lg dark:border-slate-700 dark:bg-slate-800">
           <input
             ref={inputRef}
             type="text"
