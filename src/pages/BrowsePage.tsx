@@ -17,10 +17,6 @@ import { ErrorBoundary } from "../components/ErrorBoundary";
 const PAGE_SIZE = 24;
 
 export function BrowsePage() {
-  // Search + page live in the URL (?q=&page=), not local state, so the
-  // browser's Back/Forward actually restores what you were looking at —
-  // and the page unmounting/remounting (e.g. after visiting a Pokemon's
-  // detail page) doesn't wipe them back to defaults.
   const [searchParams, setSearchParams] = useSearchParams();
   const search = searchParams.get("q") ?? "";
   const page = Math.max(1, Number(searchParams.get("page")) || 1);
